@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JetClientState">
+    <option name="draftsState">
+      <draftsState>
+        <option name="requests">
+          <list>
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  &quot;message&quot;: &quot;php artisan vendor:publish --provider=\&quot;Junges\\Kafka\\Providers\\LaravelKafkaServiceProvider\&quot;\n&quot;&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </list>
+        </option>
+      </draftsState>
+    </option>
+    <option name="id" value="a4fccb15-080d-45f9-80de-99b8ead8b71d" />
+    <option name="version" value="6" />
+  </component>
+</project>

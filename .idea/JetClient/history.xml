@@ -1,0 +1,745 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="History">
+    <option name="requestHistoryStates">
+      <list>
+        <requestHistoryState>
+          <option name="dateTime" value="1761597945264" />
+          <option name="id" value="0cb162ee-55ce-4771-9d8b-6a7f9c1856fc" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message1'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="2" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:45:45 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6Ino4Zi8zbFl0YWljSng4SkhRWEJvNGc9PSIsInZhbHVlIjoiUXFSR1JDY2FjRXNKbG96Yml4NzZwWC9jQnRPOFk2b0w2UXdGM3R3NjdBTUdocWtJbXY3cGcxcUFGc2dvanZQbEFoMWJKVEhtM3VWOUkyamxhSGFQNDdsaXNtY3B1dHJLUURWKytKUWd1ZjZOU0NJVXJoTUdHdGFEZnp0NnlCSmYiLCJtYWMiOiI3OGVmMGJmNjU1NThjMGM3NjQ1Nzg4ZTdjNmVkOTFlMjUyNGM2MmI5MzFmMmQ1N2Q4NTE0ZmIxMDE3NWIzZDlkIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:45:45 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6Ii9mWHpEYlR2L0svQVF1OGFhcEZXRUE9PSIsInZhbHVlIjoibkZsQ25UNm44cm1pdElvVmc1Q1d3NGZDbUo0L3ZyMWFBZmFDSGF5VFRWcVl4T0RFZzF3bkRqQmZCRTFLeUpicnd6MlN3TDdQYWVJbnJKSC9UYytkOGNhbDUwUngzdXE4eUUrOThVQVZDTkY5bTk1Q1czNW1OQjlYbGZNYkZNblUiLCJtYWMiOiJiN2Y0ODZjMGE3YWQ4NDg0NmJkMjgxMWYwN2IwOGJkMzMwOTg1MTE2M2M5ZDMyZjc5MTkyZGFhZmEzODQ0MDNiIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:45:45 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="0cb162ee-55ce-4771-9d8b-6a7f9c1856fc" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="2537" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761597949619" />
+          <option name="id" value="31080ee4-a4e9-4faf-a5ec-2f40f40bd234" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message2'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="1" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:45:49 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6IlU2WTBBa0xrZjF6SStzNEZPektqZUE9PSIsInZhbHVlIjoid0RKQmNQQVJZV3ZHaVorck13K28zNGxTbUtlOG4xdE1yMzgydTJhNHMyWk1FYXlmc0tmTTg0NHRxZXp2dERjNUNOb1JVanNNWno2a2NnNFc5TlNvTnlVaEVyMlNGaGI3cHN3WTBDOFZzSkVabW1Pb1pRb3VZVnhLZVdzOTRJL3QiLCJtYWMiOiIzZDYyNzg0MDAwMzYxODViOGY1NWJiZWIyNTdhZDA5NjA5Y2FiNDg3NWM0N2UxZDAxZTg3ZjAyNGVkOTAxMmIyIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:45:49 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6IldtU0IyWnNsN2UvVWpYa1FsWWV2MkE9PSIsInZhbHVlIjoiVGhHSUw0a3hxL09NZG9IOTFVSms5VlVIOHlaeXU3RmtvM21hR1M2d3FMYVpPVjlyYzdXSExzeThoMlRSYTJNalVWUDJEQXFjRDVOcUZLb2pwb3l0SFRBZFhHU0tzQjNFbGJHRnJDaEltb1YzTEc2dGY5ZjBSNTdFRkxlZDVMb1IiLCJtYWMiOiIwNzY4NDcyNjg5MGE5OTM5ZTM5OTg3NTZlZjI2Nzk1MGM4YjJiYWJiZGM3NWY5Yjk3NGE2MzY2MzM1ZTEwZjFiIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:45:49 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="31080ee4-a4e9-4faf-a5ec-2f40f40bd234" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="826" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761597966045" />
+          <option name="id" value="33471829-afcd-45c7-9490-33c27fc80db8" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message3'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:46:06 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6IjR1NFlKWXNSTGlleDMvdUxiU0MvRlE9PSIsInZhbHVlIjoieUxlMnVqc0ZadHlCK1lxaFRjSHY2QzVSYmw3RW9JTTV1NWFmcDJkdFhlTkczUEZ6YjZNbVpRc2JidzMrekJFTld4eTN2NDdRbnlPU1NZZld0aW41VFBxT0ZsbzZiL1NKRW8zS2Rvc2FjRFdSaXBhRFZHUDlmVHQ3bHlXNXI0SkUiLCJtYWMiOiIxOWFkNmZkZDhkM2M3YWM3ODUzOTZmOWJhOGZiZGQzYTExNzEyMzZkY2JmM2IwYTc2NGMyOGVkOWMxZWQyMTcwIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:46:06 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6Im1EQ1hmT2xOUTVLYzF4TUVFTjEwa3c9PSIsInZhbHVlIjoiVFBaK1dLbVUxNWhKZzVuWjdsN0xzK25LS2ZTMkpSV2NSSTBWaDViZ2I4aXUvcDVLb1NsMmFMalBxeHk4Ukk5NU9jeDd6alBjQ2UxbDdjN3lFZ2dUNWU0WXlpQUJTQ2RVOUhMYjZqMVNUWHpnS1VqajllM2JKRDVXMkl6OUEyTXkiLCJtYWMiOiIzZjFkMzM5YTUxOWM5ZmM0ZjQ3MzU2NDg4MDYxNDdmOTZkOGM2ZTcwNjI1Y2JjNDcwNjVjNjVlNzBmMzM1MDRkIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:46:06 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="33471829-afcd-45c7-9490-33c27fc80db8" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="67" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761598044873" />
+          <option name="id" value="3ffa08ea-498f-47e0-a02c-8a01e4a23393" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message4'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="2" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:47:24 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6IitJeEk1b2Z1aS9TRkJ2K1lHYnpLMVE9PSIsInZhbHVlIjoiSW9McEFySGNheTYyZzNmTkF0dVZNQ2RwcmhTb1ZnN0tpM2VMS2pzSExHMDdGTEQ1VVAwTFlDZ3A2YWhOcEJGT0lCOGdMb1h1alVOQTJGZWZrTkhvWklFaWZ6WDFBdzN0eHFkR01MSkplUE9VcnE1K3JPR0RhQUJTYzZrWTBLSHEiLCJtYWMiOiI2NmFmMTA2Yzk0OTYzZjk2ZWEzMTY5NTNjZWQwZDMwNWZjN2EzYzc1YjM5ZmI1M2Y5ZGVhYzNkYzBmNDI1OTdiIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:47:24 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6ImlqdWp1WVhscE5Lc3BaM3Nja3FObHc9PSIsInZhbHVlIjoibTd6aU4xL0FPYXB5YmU5Y1NPM0JzMTQyekcxK1lRaU5rT00yNlcyUGNWQWs3VENiK3BIWkJlQ3VGaGpRR29HM20zcm1NY1RMZms3VWErUVJqQkZma002MytKWURCYWJSZFpPMzNibHRYZUJsMzBOYzRQbmZGQjd3UVhkSnRhWjkiLCJtYWMiOiIyNWQ2OTgzYjIwNzA2YmFmNDM5YzdmYTYxZjc1NTY3MDY4NDM0ODFlNjFlOWYzMjY1MGMxODViODAzMGEyOTEyIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:47:24 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="3ffa08ea-498f-47e0-a02c-8a01e4a23393" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="72" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761598058182" />
+          <option name="id" value="0820d037-33a3-45cd-95df-eb037574cd5c" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message4 привет'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:47:38 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6IlVHZlo1SG9uSWhqMzJPLzA1U0xydHc9PSIsInZhbHVlIjoiTWhyTGZrN0JYVjRad3RIelNnZG1MVkNDbEJDRXV5RXplYWtZcEx5RE5aWjJNTkNYUEc5d0dUTEtKcXRmaXMrT2Jhc09TOGE3OHBDNWlCSG41Z0k4RWxNMlpuOEU0Um91cFdZRGphQ3oxczEvWllvbGNVQmFmc0dmRWVhbkx5ZEsiLCJtYWMiOiIwODNjZGJiZThjOTBkNGUwMDlhMzkyYTk5MmVmNjEwMGVhYzMwOTAxYTJhMzQzYTlmYjdlMWI5MDMwN2Y5N2RiIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:47:38 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6InNMazZOOEMyQzBZMWx4T1lMbmFRK0E9PSIsInZhbHVlIjoiZHFIY0p4OHliV0Mzd0lLUmxzamcvbGpHeGFpbmJYUlRUSmQzc0dMaDlnL2s0L2NWU3hDY1lNNzNMNjkyaHVsTDEvQTNiYTRyaDhTd25IZ0VzZHFQU1FyeW04VmtIMUJua1IzMlQyUThQU1Uwc1hkd0l4K0dPZi9qdjJJNjZ0ZnoiLCJtYWMiOiIyMDM1ZWFmZTJlMGMzMzkxM2M1Yjk0N2YzYjU4YWYyNDE0M2VmZTVkMmQ0YTBkMDk0ZTFmNWJkNzQ1ZGYwNDEzIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:47:38 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="0820d037-33a3-45cd-95df-eb037574cd5c" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="77" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761598103329" />
+          <option name="id" value="a2fa2c54-0725-4871-8e41-413749c56a95" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message4 привет'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:48:23 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6IlUrOUwxengwQkJBQlI5Z2VzenFvbGc9PSIsInZhbHVlIjoiL085bkE1K1ZFMStPdUU0MENnam5MOUxnQURtVkNmQWN2SGNBYm5lNjBaSjBkNTJFdlJPODU0aFYwckhVUjhEOFJHSm1uZjJvVlZjWjR2T1ZBcnlXeHIwRTV2ZkQvbGFVL2Q3d2JraWdiamJ4L3NDWkNQVnB0Q3RIb3FrejFFbEwiLCJtYWMiOiIxNWM4NjEzY2M1ZGVhMTdlZTYzMjk0MWE5YjcyMzJiMmE2NDljMTBmNGI4MzkyODdhYWExNTUwZDE4ZTgxZjBhIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:48:23 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6IjdiM0JNYUhoM3FTRmV6ZHA4U3YzSXc9PSIsInZhbHVlIjoiNDRONmtMazZWSHd1alFSUmdjTDVZQWFDVlpucUhHdTc5NjIwQU9NSUNBR1V5ZVdmQm41K3pHcGZVV2xkY21FdUk0TkpwOFdVUWNHY3BJWVd6NENCdktDZGQ5aWw0dVVoU3A1MmRCTUJ2Wi9PZ21rem5vSDArclBTdnptZDVhYzciLCJtYWMiOiI2YzRiMmU4ZDE3M2FkZjA4MWUzY2I2ZGRiNjk4ZGNkYzU3MTY2M2ZiZDQyOWY0NjYxZjk3ZmVmMDkyOGRjZTY0IiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:48:23 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="a2fa2c54-0725-4871-8e41-413749c56a95" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="72" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761598114251" />
+          <option name="id" value="336e20a6-fd37-4b2d-9575-1e36c78405c5" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message34'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="1" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:48:34 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6IklONmZJWm5SQjBlYzZDZHE1Umo2T0E9PSIsInZhbHVlIjoianhmazNTSTdDMzFaNnQzV1VVRVBQME0vazVXZWY4akhCV09DTHVpcXdBRHUrOS9Pb2hZZS84Zmx5c2V0RGlPb05aMDFHdTdocWN0MU1oQ2RYTHFzcVJxeTBZODRuNEpHVm1UZEtzZlo5VG1ZMlN4bDlndHYxRUt3M1JTeVRHZm4iLCJtYWMiOiI3NTJlZmM2MmVmNTQyN2ZkNzhlYWJhMGYwNjUyODhjNTYxYTcxMzVjOTg1OWJhMjkyZTA1Y2M1OTc3NTM0YzlmIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:48:34 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6ImVuRjVsMnY4N2hKUURhVXpQYWxhcGc9PSIsInZhbHVlIjoiYTVSQnVnYUZzcmorVE5OOHNUcDhpSU16SEV0ZTVDYW9MTTA5Z2s3dkF5emRKNVp0cS8wdGN4cEpSeUlUY0VPZzlSRXJjRWhmZUNCMXp5ZlN2V214UGs2VHN3VlU4SUxjVWRqNHU0TnlPbmtpUWFrd1l4Zk1BZGJHVURMeGJ3U1UiLCJtYWMiOiIwMzU0YjUxM2ViMmIyNmQ0NzA3ODIzMjU5MWNhZDllZjYyOGRiOWFjMDJjNDViNDBkZGNjZTQ3MzRiMmYwZjc2IiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:48:34 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="336e20a6-fd37-4b2d-9575-1e36c78405c5" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="75" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761598130500" />
+          <option name="id" value="a99ab311-01ff-497c-8040-817af2260bcf" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  'message': 'test message43'&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Mon, 27 Oct 2025 20:48:50 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6Imozcy9JRG1UWUhHNm1MNlZWaFFVR2c9PSIsInZhbHVlIjoicExUMVpwV0xWRTVyUHZraGJKNW1GZE9wOFNUTFdiUFlBK01qWklyQmxpNFhnSnFQQlEzRDhPcU1JOFBtR1crUWQvSmRHejc5bUpZZDJoTkpvZUZqbDhuRUhHdUhyS2NUa3EyWWNUUHBzUXRDeEovN1hvU3BJQ1FkNmJsZXJKS00iLCJtYWMiOiI5NmIwOGMyYWNmOWNjYzBkYjE0NzdmZjJhOWNhNjQzYjM3MDBiNmY2YWIxZDE5Y2EyZmRjYjI3OGU4MDI3ODQ4IiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:48:50 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6Ijl5cFZMRGdidGVHZkppaksxYUN2ZFE9PSIsInZhbHVlIjoiVlZQa0MrOEZkeDN1cG1SUUNXeFZrMVNoZ0djZjhsbTBVcVpTd3NqeW5USEpVS1dTL1QrZWJ1a3RrQjZURENjS0FPVTFKWFhTeEJFVHd5L2Q3YnA1MldxNnBKbEVZTkFJcWw3SEt0K1hoNWpQMDBZb3lNUktYMktNOGQ1Z0lITnciLCJtYWMiOiJiMWQ2ODc4ZTJkYzc3MmQyNDk2ZTNmZmQ5ZDU1ZDgxNjg1MWIyNTY4YjdhNThkYjI0MGQwNDYwM2I1MTJkNzMyIiwidGFnIjoiIn0%3D; expires=Mon, 27 Oct 2025 22:48:50 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="a99ab311-01ff-497c-8040-817af2260bcf" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="74" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761633281218" />
+          <option name="id" value="8fafa0d7-3ae2-4231-b86b-f541ad73e160" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  &quot;message&quot;: &quot;php artisan vendor:publish --provider=\&quot;Junges\\Kafka\\Providers\\LaravelKafkaServiceProvider\&quot;\n&quot;&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="136" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Tue, 28 Oct 2025 06:34:41 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6ImFERXpmL0pTcEpkTDVFcGpYMlNhNlE9PSIsInZhbHVlIjoiV011WldTaFZPU2FRRXljZzJCMklmVkZUUlQ1dnVIQ0g5Rzd0MkRTL0tlVVN4WFBBVm5hTE5qbFVuckFjaHFyQXVtbUkrOHFlVGMrTkgzTWI5d1RnNFRaTlFQZXhOeUdDeThPKy9xZE1RVlFTb2dENUJUMERZdXVqcDB1OExIR3AiLCJtYWMiOiI1NTE1NDMyY2YwZTVjYmM5MzdkYTNlZGQ4MTdkZTY0MDYxYjczZjBkMTg5ZDJiMTA5M2VhNTRlMDZhMTliZDY2IiwidGFnIjoiIn0%3D; expires=Tue, 28 Oct 2025 08:34:41 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6IjFvc25mQW5Mdy9zV2RySCtlWm1XYkE9PSIsInZhbHVlIjoiWmY0bFFQQVZrUG1FSjlLUWF5b09vODJya201bXE2emw2bXp1clhuUHVVT0FENGNvRUI0Rk9qNUpVeTgyMnJqWlhlaUM0WXh5NkpvSjRaTjFITXNTQ2xmZStONndiR2hld09OdndyUm5NK2ZDc3I4VUFMUlorRjgwOHVhbXM3MDMiLCJtYWMiOiJjZDQxNGJmOWQ1ZjI3YmNjYzFlMmE5YzM2NzZhOTUxYWM4ZWM5MjFiN2M1MDI1MWE3MDE1ZWU5NDZiNWEyOWNkIiwidGFnIjoiIn0%3D; expires=Tue, 28 Oct 2025 08:34:41 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="8fafa0d7-3ae2-4231-b86b-f541ad73e160" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="3889" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+        <requestHistoryState>
+          <option name="dateTime" value="1761633518773" />
+          <option name="id" value="48907d84-a7b3-4993-9b9e-e716c350f0d7" />
+          <option name="request">
+            <requestState>
+              <option name="body">
+                <bodyState>
+                  <option name="raw" value="{&#10;  &quot;message&quot;: &quot;php artisan vendor:publish --provider=\&quot;Junges\\Kafka\\Providers\\LaravelKafkaServiceProvider\&quot;\n&quot;&#10;}" />
+                  <option name="type" value="JSON" />
+                </bodyState>
+              </option>
+              <option name="id" value="80fcc916-b347-4daa-9bba-461eb26b05fe" />
+              <option name="method" value="POST" />
+              <option name="name" value="Draft" />
+              <option name="url" value="http://localhost:8000/send" />
+            </requestState>
+          </option>
+          <option name="response">
+            <responseState>
+              <option name="bodyBytesBase64" value="eyJtZXNzYWdlIjoiXHUwNDIxXHUwNDNlXHUwNDNlXHUwNDMxXHUwNDQ5XHUwNDM1XHUwNDNkXHUwNDM4XHUwNDM1IFx1MDQzZVx1MDQ0Mlx1MDQzZlx1MDQ0MFx1MDQzMFx1MDQzMlx1MDQzYlx1MDQzNVx1MDQzZFx1MDQzZSJ9" />
+              <option name="bodyString" value="{&#10;  &quot;message&quot;: &quot;Сообщение отправлено&quot;&#10;}" />
+              <option name="code" value="200" />
+              <option name="connectionEstablishingTime" value="2" />
+              <option name="contentType" value="application/json" />
+              <option name="headers">
+                <list>
+                  <headerState>
+                    <option name="key" value="Server" />
+                    <option name="value" value="nginx/1.29.2" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Content-Type" />
+                    <option name="value" value="application/json" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Transfer-Encoding" />
+                    <option name="value" value="chunked" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Connection" />
+                    <option name="value" value="keep-alive" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="X-Powered-By" />
+                    <option name="value" value="PHP/8.2.29" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Cache-Control" />
+                    <option name="value" value="no-cache, private" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Date" />
+                    <option name="value" value="Tue, 28 Oct 2025 06:38:38 GMT" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="XSRF-TOKEN=eyJpdiI6Ik55VVUwZzhGYitMZ25PSkVlajVZSWc9PSIsInZhbHVlIjoiU0Q1T0VHRWk2VEZsL0lRSTJ5eU01YWJaUzdrUExGcE9NUUhpTkJ0dlMrNWlyV0lrVHI1NDVqWnF0U3p4ckFNNVZaTTdsUTd3VisxREVlaUNXVFNlWHQxcnZqMFJ1ejBkSjN5eVM1R3JlT2dDVTJtZk9IM04xQTNDait1U3ZJaE0iLCJtYWMiOiI2NDc5YmFmNzdmNTBmNTgwYjk0ODRjYmZiM2JkOGRhNzIwMDI5ODNhZGZkMzQzMmI4NjE0MzcxOTExZjZlYWRmIiwidGFnIjoiIn0%3D; expires=Tue, 28 Oct 2025 08:38:38 GMT; Max-Age=7200; path=/; samesite=lax" />
+                  </headerState>
+                  <headerState>
+                    <option name="key" value="Set-Cookie" />
+                    <option name="value" value="laravel-session=eyJpdiI6Ii9iY3BrS1JtSGYrSUxCQ3dKbjdYQlE9PSIsInZhbHVlIjoiaDJ4Mk5OTUtUamdiV1hmK2xiSTc4VCt5QVY3Ykd3M2ErTTlpZnltWnI3dldPRDlBdTIzeW1MZkxTaXJHMmhuV0lBOXREV2dRRTBueXBpODZ5a1BSd2kyYTRKVDhhSVFqTjFtY2hMY0k4bmlkLzR0eE54a0tGWjJQVUkzWUY2ZTciLCJtYWMiOiIyYzUyYjliNzdkYjhhMGY3Nzg3YzhjYmQ5MjIzY2ZmOTI2NDUzYjY4ZWIyMzcwYjE5ZWM3ZWY0ODcyZWM0NmJmIiwidGFnIjoiIn0%3D; expires=Tue, 28 Oct 2025 08:38:38 GMT; Max-Age=7200; path=/; httponly; samesite=lax" />
+                  </headerState>
+                </list>
+              </option>
+              <option name="id" value="48907d84-a7b3-4993-9b9e-e716c350f0d7" />
+              <option name="message" value="OK" />
+              <option name="prettyResponseType" value="JSON" />
+              <option name="rawBodyString" value="{&quot;message&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e&quot;}" />
+              <option name="size" value="129" />
+              <option name="time" value="2542" />
+            </responseState>
+          </option>
+          <option name="workspaceId" value="drafts" />
+        </requestHistoryState>
+      </list>
+    </option>
+  </component>
+</project>

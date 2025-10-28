@@ -1,0 +1,82 @@
+services:
+  laravel-kafka: # Имя сервиса -хоста внутри Docker
+    image: confluentinc/cp-kafka:latest
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      # --- Настройки KRaft (как-то много их) ---
+      KAFKA_PROCESS_ROLES: "broker,controller"
+      KAFKA_CONTROLLER_LISTENER_NAMES: "CONTROLLER"
+      KAFKA_LISTENERS: "PLAINTEXT://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093,PLAINTEXT_HOST://0.0.0.0:9094"
+      KAFKA_ADVERTISED_LISTENERS: "PLAINTEXT://laravel-kafka:9092,PLAINTEXT_HOST://localhost:9092"
+      KAFKA_CONTROLLER_QUORUM_VOTERS: "1@laravel-kafka:9093"
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: "CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT"
+      KAFKA_INTER_BROKER_LISTENER_NAME: "PLAINTEXT"
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    networks:
+      - laravel-kafka-net
+
+  # --- Laravel Producer ---
+  producer-app:
+    build:
+      context: ./sender # Путь к папке с Dockerfile и кодом
+      dockerfile: Dockerfile
+    volumes:
+      - ./sender:/var/www/html # Синхронизация кода
+    depends_on:
+      - laravel-kafka
+    # environment:
+    #   - DB_HOST=mysql # Пока не используется БД
+    #   - REDIS_HOST=redis # Пока не используется Redis
+    networks:
+      - laravel-kafka-net
+    # expose: # Пока не нужно открывать порт наружу
+    #   - "80"
+
+  # --- Laravel Consumer ---
+  consumer-app:
+    build:
+      context: ./receiver # Путь к папке с Dockerfile и исходниками
+      dockerfile: Dockerfile
+    volumes:
+      - ./receiver:/var/www/html # Синхронизация кода
+    depends_on:
+      - laravel-kafka
+    command: >
+      sh -c "
+        # Самый простой вариант подождать. Контейнер автоматом перезапустится при ошибках. Не нужно руками в контейнере запускать.
+      sleep 10
+        # Запускаем консольную команду для сервиса получения сообщений из Kafka
+      php artisan app:kafka
+      "
+    # environment:
+    #   - DB_HOST=mysql # Пока не используется БД
+    #   - REDIS_HOST=redis # Пока не используется Redis
+    networks:
+      - laravel-kafka-net
+    # expose: # Пока не нужно открывать порт наружу
+    #   - "80"
+    restart: always # Поставил, т.к. использую команду артизан для запуска сервиса получения сообщений
+
+  # --- Nginx для доступа к API Producer (чтобы не открывать напрямую порт к сервису отправки) ---
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "8000:80" # Открываем порт 8000 на хосте
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf # Путь к файлу конфигурации Nginx
+    depends_on:
+      - producer-app
+    networks:
+      - laravel-kafka-net
+
+networks:
+  laravel-kafka-net:
+    driver: bridge
+
+volumes:
+  kafka_data:
